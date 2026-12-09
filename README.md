@@ -1,13 +1,27 @@
-# Ellen Habash
+[![Ellen Habash — Software Developer, Applied AI & Backend](assets/profile-header.png)](https://ellenhabash2.github.io/)
 
-**Software Developer · Applied AI & Backend**
+I build document-grounded AI applications and backend services, work with ERP integrations, and am pursuing an M.Sc. in Computer Science.
 
-I work on document-grounded AI applications, backend services, and ERP integrations. I’m pursuing an M.Sc. in Computer Science and work with REST APIs, SQL, Odoo, and SAP Business One.
+**[Visit my portfolio ↗](https://ellenhabash2.github.io/)**
 
-**[Portfolio and engineering case studies ↗](https://ellenhabash2.github.io/)**
+## Featured case studies
 
-## Selected engineering work
+### Smart Study Assistant
 
-- **[Smart Study Assistant](https://github.com/ellenhabash2/SmartStudyAssistant)** — A Python and Streamlit team project that turns course PDFs into study plans and retrieves relevant passages for tutor questions. I worked on question routing and saved study progress. [Case study](https://ellenhabash2.github.io/projects/smart-study-assistant.html)
-- **[AeroMind](https://github.com/ellenhabash2/airport-operations-ai-agent)** — A university team project using Gemini tool calls over seeded airport data in PostgreSQL. I contributed the initial Flask backend and persistent tool-call history. [Case study](https://ellenhabash2.github.io/projects/aeromind.html)
-- **[Arena Mapping & Navigation](https://github.com/ellenhabash2/Arena-mapping-navigation)** — A robotics report and maps documenting how sensor readings and odometry were used to reconstruct arena boundaries.
+**Python · Streamlit · PDF retrieval · SQLite**
+
+A team project that turns course PDFs into study plans and retrieves relevant passages for tutor questions. I worked on question routing and persistence for study progress, quizzes, and exams.
+
+[Read the case study →](https://ellenhabash2.github.io/projects/smart-study-assistant.html) · [View source](https://github.com/ellenhabash2/SmartStudyAssistant)
+
+### AeroMind
+
+**Flask · Gemini · PostgreSQL · React**
+
+A university team project that uses Gemini function calls over seeded airport data. I contributed the initial Flask backend and built persistent tool-call history across the database, API, and chat interface.
+
+[Read the case study →](https://ellenhabash2.github.io/projects/aeromind.html) · [View source](https://github.com/ellenhabash2/airport-operations-ai-agent)
+
+## Robotics
+
+[**Arena Mapping & Navigation**](https://github.com/ellenhabash2/Arena-mapping-navigation) documents how sensor readings and odometry were used to reconstruct arena boundaries. [**PID Line-Following Robot**](https://github.com/ellenhabash2/line-following-pid) includes NXC controllers and Python plots of position, heading, and sensor readings.
