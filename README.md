@@ -1,4 +1,9 @@
-[![Ellen Habash — Software Developer, Applied AI & Backend](assets/profile-header.png)](https://ellenhabash2.github.io/)
+<a href="https://ellenhabash2.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header.png">
+    <img src="assets/profile-header-light.png" alt="Ellen Habash — Software Developer, Applied AI &amp; Backend">
+  </picture>
+</a>
 
 I build document-grounded AI applications and backend services, work with ERP integrations, and am pursuing an M.Sc. in Computer Science.
 
